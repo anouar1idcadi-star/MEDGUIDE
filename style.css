@@ -1,0 +1,164 @@
+/* style.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+    background: #f4f7fc;
+    color: #1e293b;
+    padding: 20px;
+    line-height: 1.7;
+}
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 32px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+    padding: 40px 50px;
+}
+
+/* --- Navigation --- */
+nav {
+    background: #0b2b4a;
+    border-radius: 60px;
+    padding: 10px 20px;
+    margin-bottom: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+nav a {
+    color: #e0f2fe;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 20px;
+    border-radius: 40px;
+    transition: 0.2s;
+}
+nav a:hover {
+    background: #1e4a6f;
+    color: white;
+}
+
+/* --- Titres --- */
+h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #0b2b4a;
+    border-left: 8px solid #2a7de1;
+    padding-left: 20px;
+    margin: 30px 0 20px;
+}
+h2 {
+    font-size: 2rem;
+    margin: 40px 0 15px;
+    color: #1e3a5f;
+    border-bottom: 3px solid #dbeafe;
+    padding-bottom: 6px;
+}
+h3 {
+    font-size: 1.5rem;
+    margin: 30px 0 12px;
+    color: #1e3a5f;
+}
+h4 {
+    font-size: 1.2rem;
+    margin: 20px 0 10px;
+    color: #2c3e50;
+}
+
+/* --- Tableaux --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #f8fafc;
+    border-radius: 16px;
+    overflow: hidden;
+    margin: 20px 0;
+    font-size: 0.95rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+th {
+    background: #e2e8f0;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 12px 16px;
+    text-align: left;
+}
+td {
+    padding: 10px 16px;
+    border-bottom: 1px solid #e9edf2;
+}
+tr:last-child td {
+    border-bottom: none;
+}
+tr:hover td {
+    background: #f1f5f9;
+}
+
+/* --- Arbres décisionnels (style en cascades) --- */
+.decision-tree {
+    background: #f0f6fe;
+    border-radius: 24px;
+    padding: 25px 30px;
+    margin: 30px 0;
+    font-family: 'Fira Code', 'Consolas', monospace;
+    font-size: 0.95rem;
+    white-space: pre-wrap;
+    line-height: 1.8;
+    box-shadow: inset 0 0 0 1px rgba(42, 125, 225, 0.15);
+    border-left: 6px solid #2a7de1;
+    color: #0b2b4a;
+}
+.decision-tree .branch {
+    color: #b45309;
+    font-weight: 700;
+}
+.decision-tree .node {
+    color: #1e40af;
+    font-weight: 600;
+}
+.decision-tree .leaf {
+    color: #0b5e42;
+}
+.decision-tree .urgent {
+    color: #b91c1c;
+    font-weight: 700;
+}
+
+/* --- Listes --- */
+ul, ol {
+    padding-left: 28px;
+    margin: 12px 0;
+}
+li {
+    margin: 6px 0;
+}
+
+/* --- Responsive --- */
+@media (max-width: 700px) {
+    .container {
+        padding: 20px;
+    }
+    nav {
+        flex-direction: column;
+        align-items: stretch;
+        border-radius: 30px;
+        padding: 10px;
+    }
+    nav a {
+        text-align: center;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    table {
+        font-size: 0.8rem;
+        display: block;
+        overflow-x: auto;
+    }
+}
